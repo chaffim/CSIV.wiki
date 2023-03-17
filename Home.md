@@ -1,7 +1,10 @@
 ![](https://github.com/chaffim/CSIV/blob/main/CSIV-logo_new_100.png)
 
 
+Disciplina de Graduação em Engenharia Eletrônica da Universidade de Brasília - UnB
+
 **FGA0095 – CODIFICAÇÃO E COMPRESSÃO DE SINAIS, IMAGENS E VÍDEO**
+
 > Prof. Marcus Chaffim - web: http://fga.unb.br/marcus.chaffim 
 
 **PLANO DE ENSINO** (CURSO MINISTRADO EM MODALIDADE REMOTA):
