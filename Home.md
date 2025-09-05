@@ -5,16 +5,16 @@ Disciplina de Graduação em Engenharia Eletrônica da Universidade de Brasília
 
 **FGA0095 – CODIFICAÇÃO E COMPRESSÃO DE SINAIS, IMAGENS E VÍDEO**
 
-> Prof. Marcus Chaffim - web: http://fga.unb.br/marcus.chaffim 
+> Prof. Marcus Chaffim - web: https://pesquisar.unb.br/professor/marcus-vinicius-chaffim-costa
 
-**PLANO DE ENSINO** (CURSO MINISTRADO EM MODALIDADE REMOTA):
+**PLANO DE ENSINO** 2025-02 (CURSO MINISTRADO EM MODALIDADE PRESENCIAL):
 
-> https://github.com/chaffim/CSIV/blob/main/CSIV_2021-01_Plano_de_Ensino_-_modalidade-remota.pdf
+> https://github.com/chaffim/CSIV/blob/main/CSIV_2025-02_-_Prof_Chaffim.pdf
 
 
-**Semestre:** 2021/01
+**Semestre:** 2025/02
 
-**Turma A (46M34):** quartas e sextas-feiras, modalidade remota.
+**Turma 01 (46T23):** quartas e sextas-feiras, 14h00 às 15h50.
 
 **Créditos:** 4 integralizáveis; Carga horária semanal prevista: 8 horas (4 horas de atividades práticas; 4 horas de estudo).
 
