@@ -19,5 +19,7 @@ Disciplina de Graduação em Engenharia Eletrônica da Universidade de Brasília
 **Créditos:** 4 integralizáveis; Carga horária semanal prevista: 8 horas (4 horas de atividades práticas; 4 horas de estudo).
 
 **PRÉ-REQUISITOS:**
-FGA0102  Sinais e Sistemas para Engenharia & FGA0157  Probabilidade e Estatística Aplicado à Engenharia.
+FGA0102  Sinais e Sistemas para Engenharia 
+&
+FGA0157  Probabilidade e Estatística Aplicado à Engenharia.
 
