@@ -63,17 +63,19 @@ FGA0157 Probabilidade e Estatística Aplicado à Engenharia.
 
 ### Programa – CSIV (FGA0095)
 
-1. **Modelos e codificação**, Amostragem e quantização, Vídeo e sinais multidimensionais;
-2. **Princípios de codificação**, Entropia, Informação mútua, Codificação de fonte e de canal, Métricas objetivas de desempenho de codificadores, Compressão sem perdas e compressão com perdas, Critérios de distorção, Teoria taxa-distorção;
-3. **Códigos (livres) de prefixo**, Códigos de comprimento variável, Codificação de Huffman e correlatas, Codificação Aritmética;
-4. **Métodos de dicionário** estáticos e adaptativos, Compressão baseada em contextos, Compressão de imagens sem perdas;
-5. **Quantização** uniforme e não-uniforme, Quantização adaptativa, Quantização vetorial, Quantizadores vetoriais estruturados;
-6. **Predição**, DPCM e métodos correlatos; aplicações em compressão de imagem e de voz;
-7. **Sistemas lineares**, Transformadas ortogonais, Quantização e codificação de coeficientes da transformada, Aplicações em compressão de imagem, Luz e colorimetria, DCT e o padrão JPEG;
-8. **Bancos de filtros**, Multirresolução, DWT, EZW, SPIHT, JPEG 2000;
-9. **Fundamentos da audição humana**, MP3, AAC, Dolby AC-3;
-10. **Compressão de Vídeo**: modelos de cor, luminância e crominância, estimação/compensação de movimento, codificadores híbridos, MPEG-4, H.264/AVC, HEVC, AV1, VVC (H.266) e estado da arte;
-11. **Noções de IA e Aprendizado de Máquina**; redes neurais e aprendizado profundo aplicados à compressão.
+<ol type="i">
+  <li>Modelos e codificação, Amostragem e quantização, Vídeo e sinais multidimensionais;</li>
+  <li>Princípios de codificação, Entropia, Informação mútua, Codificação de fonte e de canal, Métricas objetivas de desempenho de codificadores, Compressão sem perdas e compressão com perdas, Critérios de distorção, Teoria taxa-distorção;</li>
+  <li>Códigos (livres) de prefixo, Códigos de comprimento variável, Codificação de Huffman e correlatas, Codificação Aritmética;</li>
+  <li>Métodos de dicionário estáticos e adaptativos, Compressão baseada em contextos, Compressão de imagens sem perdas;</li>
+  <li>Quantização uniforme e não-uniforme, Quantização adaptativa, Quantização vetorial, Quantizadores vetoriais estruturados;</li>
+  <li>Predição, DPCM e métodos correlatos; aplicações em compressão de imagem e de voz;</li>
+  <li>Sistemas lineares, Transformadas ortogonais, Quantização e codificação de coeficientes da transformada, Aplicações em compressão de imagem, Luz e colorimetria, DCT e o padrão JPEG;</li>
+  <li>Bancos de filtros, Multirresolução, DWT, EZW, SPIHT, JPEG 2000;</li>
+  <li>Fundamentos da audição humana, MP3, AAC, Dolby AC-3;</li>
+  <li>Compressão de Vídeo: modelos de cor, luminância e crominância, estimação/compensação de movimento, codificadores híbridos, MPEG-4, H.264/AVC, HEVC, AV1, VVC (H.266) e estado da arte;</li>
+  <li>Noções de IA e Aprendizado de Máquina; redes neurais e aprendizado profundo aplicados à compressão.</li>
+</ol>
 
 ---
 
