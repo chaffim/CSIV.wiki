@@ -47,17 +47,20 @@ FGA0157 Probabilidade e Estatística Aplicado à Engenharia.
 
 ### Ementa – CSIV (FGA0095)
 
-1. Introdução a Codificação e Compressão;
-2. Noções de Teoria da Informação;
-3. Codificadores Entrópicos;
-4. Compressão Sem Perdas e Compressão Com Perdas;
-5. Quantização Escalar e Quantização Vetorial;
-6. Codificação Diferencial;
-7. Codificação baseada em Transformadas;
-8. Codificação por Sub-bandas e Wavelets;
-9. Compressão de Voz e Áudio;
-10. Compressão de Vídeo e Codificadores Híbridos;
-11. Introdução aos Codificadores Baseados em Aprendizado de Máquina e Redes Neurais.
+<ol type="1">
+  <li>Introdução a Codificação e Compressão;</li>
+  <li>Noções de Teoria da Informação;</li>
+  <li>Codificadores Entrópicos;</li>
+  <li>Compressão Sem Perdas e Compressão Com Perdas;</li>
+  <li>Quantização Escalar e Quantização Vetorial;</li>
+  <li>Codificação Diferencial;</li>
+  <li>Codificação baseada em Transformadas;</li>
+  <li>Codificação por Sub-bandas e Wavelets;</li>
+  <li>Compressão de Voz e Áudio;</li>
+  <li>Compressão de Vídeo e Codificadores Híbridos;</li>
+  <li>Introdução aos Codificadores Baseados em Aprendizado de Máquina e Redes Neurais.</li>
+</ol>
+
 
 ---
 
