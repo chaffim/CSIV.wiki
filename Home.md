@@ -39,7 +39,13 @@ FGA0102 Sinais e Sistemas para Engenharia \
 & \
 FGA0157 Probabilidade e Estatística Aplicado à Engenharia.  
 
+### CONHECIMENTOS PRÉVIOS RECOMENDADOS
 
+- Álgebra Linear
+- Probabilidade e Estatística Aplicada à Engenharia
+- Programação Básica em Python ou MATLAB/Octave
+
+[Repositório CSIV](https://github.com/chaffim/CSIV) | [Ementa](#ementa--csiv-fga0095) | [Programa](#programa--csiv-fga0095) | [Bibliografia](#referências-bibliográficas--csiv-fga0095) | [Plano de Ensino](https://github.com/chaffim/CSIV/blob/main/CSIV_2025-02_-_Prof_Chaffim.pdf) | [Bibliografia Complementar](#bibliografia-complementar)
 
  · [Início](#csiv)
 
