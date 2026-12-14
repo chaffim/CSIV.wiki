@@ -22,11 +22,6 @@
 [SIGAA - Resumo do Componente Curricular (Código: FGA0095)](https://sigaa.unb.br/sigaa/link/public/ensino/visualizarComponente/179009)
 
 
-**PLANO DE ENSINO** (CURSO MINISTRADO EM MODALIDADE PRESENCIAL):
-
-> https://github.com/chaffim/CSIV/blob/main/CSIV_2025-02_-_Prof_Chaffim.pdf
-
-
 **Semestre:** 2025/02
 
 **Turma 01 (46T23):** quartas e sextas-feiras, 14h00 às 15h50.
@@ -45,7 +40,7 @@ FGA0157 Probabilidade e Estatística Aplicado à Engenharia.
 - Probabilidade e Estatística Aplicada à Engenharia
 - Programação Básica em Python ou MATLAB/Octave
 
-[Repositório CSIV](https://github.com/chaffim/CSIV) | [Ementa](#ementa--csiv-fga0095) | [Programa](#programa--csiv-fga0095) | [Bibliografia](#referências-bibliográficas--csiv-fga0095) | [Plano de Ensino](https://github.com/chaffim/CSIV/blob/main/CSIV_2025-02_-_Prof_Chaffim.pdf) | [Bibliografia Complementar](#bibliografia-complementar)
+[Repositório CSIV](https://github.com/chaffim/CSIV) | [Ementa](#ementa--csiv-fga0095) | [Programa](#programa--csiv-fga0095) | [Plano de Ensino](https://github.com/chaffim/CSIV/blob/main/docs/CSIV_2021-01_Plano_de_Ensino_-_modalidade-remota.pdf) | [Bibliografia](#referências-bibliográficas--csiv-fga0095) | [Bibliografia Complementar](#bibliografia-complementar)
 
  · [Início](#csiv)
 
