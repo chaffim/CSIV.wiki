@@ -40,6 +40,9 @@ FGA0102 Sinais e Sistemas para Engenharia \
 FGA0157 Probabilidade e Estatística Aplicado à Engenharia.  
 
 
+
+ · [Início](#csiv)
+
 ---
 
 
@@ -62,6 +65,8 @@ FGA0157 Probabilidade e Estatística Aplicado à Engenharia.
 </ol>
 
 
+ · [Início](#csiv)
+
 ---
 
 ### Programa – CSIV (FGA0095)
@@ -79,6 +84,10 @@ FGA0157 Probabilidade e Estatística Aplicado à Engenharia.
   <li>Compressão de Vídeo: modelos de cor, luminância e crominância, estimação/compensação de movimento, codificadores híbridos, MPEG-4, H.264/AVC, HEVC, AV1, VVC (H.266) e estado da arte;</li>
   <li>Noções de IA e Aprendizado de Máquina; redes neurais e aprendizado profundo aplicados à compressão.</li>
 </ol>
+
+
+
+ · [Início](#csiv)
 
 ---
 
@@ -114,6 +123,10 @@ FGA0157 Probabilidade e Estatística Aplicado à Engenharia.
 
 - **Y. Yang, S. Mandt e L. Theis**, "An Introduction to Neural Data Compression", *Foundations and Trends in Computer Graphics and Vision*, v. 15, n. 2, pp. 113-200, 2023 (Open Access).  
   arXiv:2202.06533. DOI: 10.1561/0600000107. [arXiv](https://arxiv.org/abs/2202.06533)
+
+
+
+ · [Início](#csiv)
 
 ---
 
