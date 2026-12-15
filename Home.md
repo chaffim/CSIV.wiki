@@ -1,3 +1,4 @@
+<a id="unb"></a>
 ![UnB | FCTE | Engenharia Eletrônica](https://github.com/chaffim/unb/blob/main/logotipos/logoEngenhariaEletronicaFCTEbw100px.png?raw=true)
 
 # CSIV
@@ -44,7 +45,7 @@ FGA0157 Probabilidade e Estatística Aplicado à Engenharia.
 
 [Repositório CSIV](https://github.com/chaffim/CSIV) | [Ementa](#ementa--csiv-fga0095) | [Programa](#programa--csiv-fga0095) | [Bibliografia](#referências-bibliográficas--csiv-fga0095) | [Bibliografia Complementar](#bibliografia-complementar) | [Plano de Ensino](https://github.com/chaffim/CSIV/blob/main/docs/CSIV_2025-02_-_Prof_Chaffim.pdf)
 
- · [Início](#csiv)
+[[ ↑ Topo ](#unb)]
 
 ---
 
@@ -68,7 +69,7 @@ FGA0157 Probabilidade e Estatística Aplicado à Engenharia.
 </ol>
 
 
- · [Início](#csiv)
+[[ ↑ Topo ](#unb)]
 
 ---
 
@@ -89,8 +90,7 @@ FGA0157 Probabilidade e Estatística Aplicado à Engenharia.
 </ol>
 
 
-
- · [Início](#csiv)
+[[ ↑ Topo ](#unb)]
 
 ---
 
@@ -128,8 +128,7 @@ FGA0157 Probabilidade e Estatística Aplicado à Engenharia.
   arXiv:2202.06533. DOI: 10.1561/0600000107. [arXiv](https://arxiv.org/abs/2202.06533)
 
 
-
- · [Início](#csiv)
+[[ ↑ Topo ](#unb)]
 
 ---
 
@@ -175,4 +174,4 @@ FGA0157 Probabilidade e Estatística Aplicado à Engenharia.
   ISBN: 9788582601242. [MinhaBCE Digital](https://integrada.minhabiblioteca.com.br/#/books/9788582601242/)
 
 
- · [Início](#csiv)
+[[ ↑ Topo ](#unb)]
