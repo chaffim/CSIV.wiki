@@ -1,4 +1,4 @@
-![](https://github.com/chaffim/CSIV/blob/main/CSIV-logo_new_100.png)
+![UnB | FCTE | Engenharia Eletrônica](https://github.com/chaffim/unb/blob/main/logotipos/logoEngenhariaEletronicaFCTE200px.png?raw=true)
 
 # CSIV
 **FGA0095 - Codificação e Compressão de Sinais, Imagens e Vídeo ([CSIV](https://github.com/chaffim/CSIV))**
