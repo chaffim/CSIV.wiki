@@ -1,7 +1,7 @@
 ![](https://github.com/chaffim/CSIV/blob/main/CSIV-logo_new_100.png)
 
 # CSIV
-**Codificação e Compressão de Sinais, Imagens e Vídeo**
+**FGA0095 - Codificação e Compressão de Sinais, Imagens e Vídeo ([CSIV](https://github.com/chaffim/CSIV))**
 <br />
 
 *Disciplina Optativa de Graduação em Engenharia Eletrônica da Universidade de Brasília - UnB*
