@@ -40,7 +40,7 @@ FGA0157 Probabilidade e Estatística Aplicado à Engenharia.
 - Probabilidade e Estatística Aplicada à Engenharia
 - Programação Básica em Python ou MATLAB/Octave
 
-[Repositório CSIV](https://github.com/chaffim/CSIV) | [Ementa](#ementa--csiv-fga0095) | [Programa](#programa--csiv-fga0095) | [Plano de Ensino](https://github.com/chaffim/CSIV/blob/main/docs/CSIV_2021-01_Plano_de_Ensino_-_modalidade-remota.pdf) | [Bibliografia](#referências-bibliográficas--csiv-fga0095) | [Bibliografia Complementar](#bibliografia-complementar)
+[Repositório CSIV](https://github.com/chaffim/CSIV) | [Ementa](#ementa--csiv-fga0095) | [Programa](#programa--csiv-fga0095) | [Bibliografia](#referências-bibliográficas--csiv-fga0095) | [Bibliografia Complementar](#bibliografia-complementar) | [Plano de Ensino](https://github.com/chaffim/CSIV/blob/main/docs/CSIV_2021-01_Plano_de_Ensino_-_modalidade-remota.pdf)
 
  · [Início](#csiv)
 
